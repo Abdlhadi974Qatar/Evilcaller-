@@ -1,9 +1,5 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 
-"""
-Evilcaller.py – Advanced Call/SMS Bomber Simulation (Educational)
-Inspired by Zphisher UI. No actual calls or messages are sent.
+Inspired by Zph UI. No actual calls or messages are sent.
 """
 
 import os
@@ -57,7 +53,7 @@ def loading_animation():
         sys.stdout.write(f'\r{CYAN}{bar} {percent}%{RESET}')
         sys.stdout.flush()
         time.sleep(0.03)
-    print(f"\n{GREEN}[✓] Evilcaller ready.{RESET}\n")
+    print(f"\n{GREEN}[✓]  ready.{RESET}\n")
 
 def confirm_educational():
     while True:
@@ -226,7 +222,7 @@ def main():
             elif choice == '3':
                 show_history()
             elif choice == '4':
-                print(f"\n{RED}[!] Exiting Evilcaller. Stay ethical!{RESET}")
+                print(f"\n{RED}[!] Exr. Stay ethical!{RESET}")
                 sys.exit(0)
             elif choice == 'Q':
                 continue
